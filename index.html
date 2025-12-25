@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1553414225691185');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1553414225691185&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROWDY BHAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        
+        /* Custom Glow Animations */
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.6); }
+            50% { box-shadow: 0 0 40px rgba(34, 197, 94, 0.9); }
+        }
+        .animate-glow { animation: pulse-glow 2s infinite; }
+    </style>
+</head>
+<body class="bg-[#1a163a] min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-[#121225] text-white w-full max-w-md rounded-[35px] shadow-2xl overflow-hidden relative border border-gray-800">
+        
+        <div class="absolute top-0 left-1/2 transform -translate-x-1/2 w-full h-32 bg-green-500 opacity-10 blur-[60px]"></div>
+
+        <div class="p-8 flex flex-col items-center text-center relative z-10">
+
+            <div class="relative mb-4">
+                <div class="w-28 h-28 rounded-full border-4 border-green-500 p-1 shadow-[0_0_30px_rgba(34,197,94,0.5)] bg-black flex items-center justify-center relative overflow-hidden">
+                    <img src="https://rowdybhai.adbhai.com/wp-content/uploads/2025/12/330c7724-9aaa-484a-82eb-f093ffc93ad6.jpeg" class="w-full h-full object-cover rounded-full">
+                    
+                    <div class="absolute bottom-0 right-0 bg-green-500 text-black rounded-full p-1 border-2 border-[#121225] z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                    </div>
+                </div>
+            </div>
+
+            <h1 class="text-3xl font-bold mb-2">ROWDY BHAI™ <span class="text-2xl"></span></h1>
+            
+            <div class="bg-[#00d66c] text-black text-xs font-black px-4 py-1.5 rounded-full uppercase tracking-wider mb-6 shadow-[0_0_15px_rgba(34,197,94,0.4)]">
+                Premium Cricket Predictions
+            </div>
+
+            <p class="text-gray-400 text-sm mb-6">Expert Analysis • Live Tips • Daily Winners</p>
+
+            <div class="text-center mb-6 w-full">
+                <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest mb-1">Link Expires In:</p>
+                <div class="text-3xl font-black text-[#ff2e55] font-mono tracking-widest bg-[#1a1a2e] py-3 rounded-xl border border-gray-800" id="countdown">
+                    00:60
+                </div>
+            </div>
+
+            <button id="joinBtn" onclick="startVerification()" class="w-full bg-[#00d66c] hover:bg-[#00c060] text-black font-extrabold text-lg py-4 rounded-xl shadow-[0_0_30px_rgba(34,197,94,0.5)] transition transform hover:scale-105 mb-4 animate-glow flex items-center justify-center gap-2 cursor-pointer">
+                <span id="btnIcon">🚀</span>
+                <div id="btnSpinner" class="hidden w-6 h-6 border-4 border-black border-t-transparent rounded-full animate-spin"></div>
+                <span id="btnText">JOIN VIP CHANNEL FREE</span>
+            </button>
+
+            <div class="flex items-center text-xs text-gray-400 mb-8">
+                <span class="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span>
+                <span class="text-white font-bold mr-1">13,323 members</span> joined this week
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 w-full">
+                <div class="bg-[#1a1a2e] p-3 rounded-xl border border-gray-800 flex flex-col items-center justify-center h-24">
+                    <span class="text-[#00d66c] text-2xl font-black">95%</span>
+                    <span class="text-gray-500 text-[10px] uppercase font-bold mt-1">Accuracy</span>
+                </div>
+                <div class="bg-[#1a1a2e] p-3 rounded-xl border border-gray-800 flex flex-col items-center justify-center h-24">
+                    <span class="text-[#00d66c] text-xl font-black">Daily</span>
+                    <span class="text-gray-500 text-[10px] uppercase font-bold mt-1">Tips</span>
+                </div>
+                <div class="bg-[#1a1a2e] p-3 rounded-xl border border-gray-800 flex flex-col items-center justify-center h-24">
+                    <span class="text-[#00d66c] text-xl font-black">VIP</span>
+                    <span class="text-gray-500 text-[10px] uppercase font-bold mt-1">Access</span>
+                </div>
+            </div>
+            
+            <p class="mt-8 text-[10px] text-gray-600 leading-tight px-4">
+                Disclaimer: Cricket predictions for entertainment and analysis only. Past performance doesn't guarantee future results.
+            </p>
+
+        </div>
+    </div>
+
+    <script>
+        // --- 1. COUNTDOWN TIMER LOGIC ---
+        let timeLeft = 60;
+        const countdownElement = document.getElementById('countdown');
+
+        const countdownTimer = setInterval(function() {
+            timeLeft--;
+            
+            let formattedTime = timeLeft < 10 ? "0" + timeLeft : timeLeft;
+            countdownElement.innerText = "00:" + formattedTime;
+
+            if (timeLeft <= 0) {
+                clearInterval(countdownTimer);
+                countdownElement.innerText = "00:00";
+                countdownElement.classList.add('animate-pulse', 'text-red-600');
+            }
+        }, 1000);
+
+        // --- 2. ANTI-BOT & FAKE CLICK LOGIC ---
+        const telegramLink = "https://Telegram.me/+cdNwS-9K8OhjYTg1"; // Hidden Link
+        let isProcessing = false;
+
+        function startVerification() {
+            if (isProcessing) return;
+            isProcessing = true;
+
+            const btn = document.getElementById('joinBtn');
+            const btnText = document.getElementById('btnText');
+            const btnIcon = document.getElementById('btnIcon');
+            const spinner = document.getElementById('btnSpinner');
+
+            // UI Feedback: Show Spinner, Change Text
+            btnIcon.classList.add('hidden');
+            spinner.classList.remove('hidden');
+            btnText.innerText = "VERIFYING...";
+            btn.classList.add('cursor-wait', 'opacity-90');
+
+            // 1.5 Second Delay to filter out Bots
+            setTimeout(function() {
+                
+                // Fire Pixel 'Lead' Event (Only for Humans who waited)
+                if (typeof fbq === 'function') {
+                    fbq('track', 'Lead');
+                }
+
+                // Redirect to Telegram
+                window.location.href = telegramLink;
+
+                // Reset Button State
+                btnText.innerText = "OPENING...";
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
